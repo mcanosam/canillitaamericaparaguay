@@ -2,47 +2,47 @@
   "voice": "es_AR-daniela-high",
   "engine": "Piper TTS",
   "version": "1.32.0",
-  "generatedAt": "2026-12-11T03:13:23.419Z",
+  "generatedAt": "2026-12-12T03:08:41.191Z",
   "answers": {
     "ueno": {
       "url": "assets/audio/respuestas/ueno.mp3",
       "urlOpus": "assets/audio/respuestas/ueno.ogg",
-      "duration": 42.53,
+      "duration": 42.75,
       "question": "Contame el hilo de Ueno",
       "intent": "ueno"
     },
     "ueno-banco": {
       "url": "assets/audio/respuestas/ueno-banco.mp3",
       "urlOpus": "assets/audio/respuestas/ueno-banco.ogg",
-      "duration": 37.22,
+      "duration": 37.9,
       "question": "¿Por qué cayó Ueno?",
       "intent": "ueno_banco"
     },
     "ueno-pena": {
       "url": "assets/audio/respuestas/ueno-pena.mp3",
       "urlOpus": "assets/audio/respuestas/ueno-pena.ogg",
-      "duration": 29.9,
+      "duration": 30.13,
       "question": "¿Por qué renunció Peña?",
       "intent": "ueno_pena"
     },
     "ueno-ahorristas": {
       "url": "assets/audio/respuestas/ueno-ahorristas.mp3",
       "urlOpus": "assets/audio/respuestas/ueno-ahorristas.ogg",
-      "duration": 37.23,
+      "duration": 37.17,
       "question": "¿Cobraron los ahorristas?",
       "intent": "ueno_ahorristas"
     },
     "bioceanico-actualidad": {
       "url": "assets/audio/respuestas/bioceanico-actualidad.mp3",
       "urlOpus": "assets/audio/respuestas/bioceanico-actualidad.ogg",
-      "duration": 80.39,
+      "duration": 80.22,
       "question": "¿Cómo viene la Bioceánica?",
       "intent": "bioceanico"
     },
     "bioceanico-historia": {
       "url": "assets/audio/respuestas/bioceanico-historia.mp3",
       "urlOpus": "assets/audio/respuestas/bioceanico-historia.ogg",
-      "duration": 64.46,
+      "duration": 64.3,
       "question": "¿Qué es el Corredor Bioceánico?",
       "intent": "bioceanico_historia"
     },
@@ -56,84 +56,84 @@
     "asuncion": {
       "url": "assets/audio/respuestas/asuncion.mp3",
       "urlOpus": "assets/audio/respuestas/asuncion.ogg",
-      "duration": 69.5,
+      "duration": 69.28,
       "question": "¿Qué pasa en Asunción?",
       "intent": "asuncion"
     },
     "soja": {
       "url": "assets/audio/respuestas/soja.mp3",
       "urlOpus": "assets/audio/respuestas/soja.ogg",
-      "duration": 66.45,
+      "duration": 66.87,
       "question": "¿Cómo viene la campaña de soja?",
       "intent": "soja"
     },
     "rio": {
       "url": "assets/audio/respuestas/rio.mp3",
       "urlOpus": "assets/audio/respuestas/rio.ogg",
-      "duration": 59.73,
+      "duration": 59.81,
       "question": "¿Cómo está el río?",
       "intent": "rio"
     },
     "deportes": {
       "url": "assets/audio/respuestas/deportes.mp3",
       "urlOpus": "assets/audio/respuestas/deportes.ogg",
-      "duration": 32.71,
+      "duration": 32.57,
       "question": "Ver deportes",
       "intent": "sports"
     },
     "deportes-proximo": {
       "url": "assets/audio/respuestas/deportes-proximo.mp3",
       "urlOpus": "assets/audio/respuestas/deportes-proximo.ogg",
-      "duration": 8.61,
+      "duration": 8.53,
       "question": "¿Cuándo juega Olimpia?",
       "intent": "sports_next"
     },
     "vacamuerta": {
       "url": "assets/audio/respuestas/vacamuerta.mp3",
       "urlOpus": "assets/audio/respuestas/vacamuerta.ogg",
-      "duration": 84.49,
+      "duration": 83.99,
       "question": "Contame lo de Vaca Muerta",
       "intent": "vacamuerta"
     },
     "vmos": {
       "url": "assets/audio/respuestas/vmos.mp3",
       "urlOpus": "assets/audio/respuestas/vmos.ogg",
-      "duration": 78.62,
+      "duration": 78.86,
       "question": "¿Qué es el VMOS?",
       "intent": "vmos"
     },
     "messi": {
       "url": "assets/audio/respuestas/messi.mp3",
       "urlOpus": "assets/audio/respuestas/messi.ogg",
-      "duration": 41.93,
+      "duration": 42.02,
       "question": "Contame el hilo de Messi",
       "intent": "messi"
     },
     "messi-final": {
       "url": "assets/audio/respuestas/messi-final.mp3",
       "urlOpus": "assets/audio/respuestas/messi-final.ogg",
-      "duration": 26.52,
+      "duration": 26.62,
       "question": "¿Cómo salió la final del Mundial 2026?",
       "intent": "messi_final"
     },
     "messi-retiro": {
       "url": "assets/audio/respuestas/messi-retiro.mp3",
       "urlOpus": "assets/audio/respuestas/messi-retiro.ogg",
-      "duration": 45.17,
+      "duration": 44.44,
       "question": "¿Messi se retira de la Selección?",
       "intent": "messi_retiro"
     },
     "messi-despedida": {
       "url": "assets/audio/respuestas/messi-despedida.mp3",
       "urlOpus": "assets/audio/respuestas/messi-despedida.ogg",
-      "duration": 36.01,
+      "duration": 35.78,
       "question": "¿Cómo fue la despedida de Messi?",
       "intent": "messi_despedida"
     },
     "fuera-de-alcance": {
       "url": "assets/audio/respuestas/fuera-de-alcance.mp3",
       "urlOpus": "assets/audio/respuestas/fuera-de-alcance.ogg",
-      "duration": 12.56,
+      "duration": 12.57,
       "question": "¿Qué pasa con el dólar?",
       "intent": "unknown"
     }
